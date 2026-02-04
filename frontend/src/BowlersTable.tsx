@@ -8,7 +8,7 @@ function BowlersTable(props: any) {
   useEffect(() => {
     const fetchBowlerData = async () => {
       try {
-        const rsp = await fetch('http://localhost:5231/api/BowlingLeague');
+        const rsp = await fetch('/api/bowlingleague');
         if (!rsp.ok) {
           throw new Error('Failed to fetch data');
         }
